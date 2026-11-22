@@ -70,6 +70,6 @@ An OpenAI key is optional. Without one, the Little Crow gives local fallback rep
 - [Current app and setup](game-version/README.md)
 - [Game-version requirements](game-version/basics/PRD_g.md)
 - [Iteration log](game-version/documents/13_Iteration_Log.md)
-- [Development weblog — dated decisions and my contributions](files/weblog-completed.md)
+- [Development weblog — dated decisions and my contributions](files/weblog_completed.md)
 
 `room-version/` is an earlier prototype. `game-version/` is the current project.
