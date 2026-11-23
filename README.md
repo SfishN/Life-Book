@@ -2,7 +2,7 @@
 
 **Write a day. Save a moment. See your room respond.**
 
-[Open the live preview](https://game-version-beta.vercel.app/) · [Read the development weblog](files/weblog_completed.md) · [Watch the demo video](https://youtu.be/GrPhHaedHUo)
+[Open the live preview](https://game-version-beta.vercel.app/) · [Read the development weblog](files/weblog_completed.md) · [Watch the demo video](https://youtu.be/GrPhHaedHUo) · [Pre-Ethics Check Form](files/Pre-Ethics%20Check%20Form%20Response%20-%20Xin%20Ding746.pdf)
 
 Life Room is a 2D web app for keeping a personal record of everyday life. You move a small character through a room and open different tools through its objects. A diary entry can change the room's light when you save it. Over time, the room becomes a place to revisit what you have done, learned, and chosen to remember.
 
